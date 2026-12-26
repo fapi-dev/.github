@@ -12,6 +12,8 @@ Register at **[id.iisis.ru](https://id.iisis.ru)** and issue a key on the "Keys"
 
 VIN decoding is billed to a prepaid balance of its own, not to the trial package.
 
+The Catalog API also works from an AI assistant as an MCP server, with the same key and the same billing per method: [setup](https://github.com/fapi-dev/catalog-openapi#use-it-from-an-ai-assistant-mcp).
+
 ## What's published
 
 | Repo | What it is |
